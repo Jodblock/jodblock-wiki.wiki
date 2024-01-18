@@ -1,6 +1,6 @@
-# Mobs and Bosses
+# Mines
 
-# Mobs
+## Mobs
 
 ### Lapis Defender
 The lapis defender is the first mob that you encounter when exploring the Mines. An easy, but powerful mob.
@@ -44,5 +44,15 @@ The first boss introduced in Jodblock, a very powerful boss that is difficult to
 Drops:
   - Spawner Fragment
   - Money
+
+# Farmland
+
+## Mobs
+
+### Critter
+A nuisance in the Farmlands, little rodents that for some reason decided to make the Farmlands their home... Even though they eat meat?
+
+Drops:
+  - Spawner Essence
 
 
